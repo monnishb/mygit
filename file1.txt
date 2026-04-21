@@ -1,3 +1,7 @@
 Hi my name is Monnish
+<<<<<<< HEAD
 I am better How are you? 
+=======
+I am good How are you? 
+>>>>>>> master
 12345
